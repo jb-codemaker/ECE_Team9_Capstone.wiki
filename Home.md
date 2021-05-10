@@ -12,5 +12,7 @@ Our project must have the ability to receive and analyze one full-length class l
 
 [Proposal Document](https://docs.google.com/document/d/1YcNP2XVLgDVtbruc-ptutkXsHnPfJws35ECDuVT-Fk0/edit?usp=sharing)
 
+[Face Analyzer code](https://github.com/jb-codemaker/ECE_Team9_Capstone/blob/student_class/src/face_analyzer.ipynb)
+
 ## Matters needing attention:
 1. Please face the camera to students.
