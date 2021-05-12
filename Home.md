@@ -20,7 +20,11 @@ First, we list each students. Then, our program uses the key-points on a face to
 
 After it initializes students it then iterates through the students list. It then starts to analyze the next frame in the lecture. A function we used cuts down the image to only a region where the student was scene in the last frame and then finds the face from that cropped image to see if the student is still there. The image is cropped using the extended region and then searches for faces in that region. If there is more than one face then we append the student attention angle list with noise. If there is no face we say the student is absent from the frame and increment by 1 (if it reaches 10 then the student is removed from the list, this is to take into account a student moving from one side of the classroom to the other) lastly if the face is exactly 1 then we update the pose and student angle.
 [[https://raw.githubusercontent.com/jb-codemaker/ECE_Team9_Capstone/8a79cd72c9209e5425a49ab1ac52534816ac9cb7/Image/cropped.png]]
+Facial analyzer code finds all the faces in the image first. Then it iterates through the student list and places the two points. If the two points are inside the box it knows that the student is already accounted for. Otherwise it adds a new student.
+
+This student will be found. this first shows that face points are not in the box so the student is not found yet. the second picture the points are in the box so the student is found and will then move onto the next face.
 [[https://raw.githubusercontent.com/jb-codemaker/ECE_Team9_Capstone/8a79cd72c9209e5425a49ab1ac52534816ac9cb7/Image/student_not_found.png]]
+This next image shows a student that showed up late. they were not in the last frame but they are in the current one. they will be added to the student list.
 [[https://raw.githubusercontent.com/jb-codemaker/ECE_Team9_Capstone/8a79cd72c9209e5425a49ab1ac52534816ac9cb7/Image/will_not_be_found.png]]
 [Face Analyzer code](https://github.com/jb-codemaker/ECE_Team9_Capstone/blob/student_class/src/face_analyzer.ipynb)
 
