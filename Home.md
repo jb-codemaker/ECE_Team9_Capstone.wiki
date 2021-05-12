@@ -17,6 +17,8 @@ Our face analyzer will analyze what students are doing in class. This will read 
 
 First, we list each students. Then, our program uses the key-points on a face to determine where the student is facing. The function then returns two points, one at he tip of the nose and the other in the direction of where the student is facing.
 [[https://raw.githubusercontent.com/jb-codemaker/ECE_Team9_Capstone/8a79cd72c9209e5425a49ab1ac52534816ac9cb7/Image/pose.png]]
+
+After it initializes students it then iterates through the students list. it then starts to analyze the next frame in the lecture.
 [[https://raw.githubusercontent.com/jb-codemaker/ECE_Team9_Capstone/8a79cd72c9209e5425a49ab1ac52534816ac9cb7/Image/cropped.png]]
 [[https://raw.githubusercontent.com/jb-codemaker/ECE_Team9_Capstone/8a79cd72c9209e5425a49ab1ac52534816ac9cb7/Image/student_not_found.png]]
 [[https://raw.githubusercontent.com/jb-codemaker/ECE_Team9_Capstone/8a79cd72c9209e5425a49ab1ac52534816ac9cb7/Image/will_not_be_found.png]]
