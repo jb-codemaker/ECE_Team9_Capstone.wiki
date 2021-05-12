@@ -24,7 +24,7 @@ Facial analyzer code finds all the faces in the image first. Then it iterates th
 
 This student will be found. this first shows that face points are not in the box so the student is not found yet. the second picture the points are in the box so the student is found and will then move onto the next face.
 [[https://raw.githubusercontent.com/jb-codemaker/ECE_Team9_Capstone/8a79cd72c9209e5425a49ab1ac52534816ac9cb7/Image/student_not_found.png]]
-This next image shows a student that showed up late. they were not in the last frame but they are in the current one. they will be added to the student list.
+This next image shows a student that showed up late. they were not in the last frame but they are in the current one. they will be added to the student list. If this happen after lecture starts, the student will count by late.
 [[https://raw.githubusercontent.com/jb-codemaker/ECE_Team9_Capstone/8a79cd72c9209e5425a49ab1ac52534816ac9cb7/Image/will_not_be_found.png]]
 [Face Analyzer code](https://github.com/jb-codemaker/ECE_Team9_Capstone/blob/student_class/src/face_analyzer.ipynb)
 
