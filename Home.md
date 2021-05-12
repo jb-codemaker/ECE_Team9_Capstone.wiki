@@ -14,7 +14,8 @@ Our project must have the ability to receive and analyze one full-length class l
 
 ## Face Analyzer
 Our face analyzer will analyze what students are doing in class. This will read the face directions of each student, including listening to a class, walking away, or being late. Typically, we define students who face the professor as paying attention. A student whose face faces elsewhere is defined as slacking. If a new student face appears while class is in progress, our analyzer will define that the student is late.
-Our program uses the keypoints on a face to determine where the student is facing. This function then returns two points, one at he tip of the nose and the other in the direction of where the student is facing.
+
+First, we list each students. Then, our program uses the key-points on a face to determine where the student is facing. The function then returns two points, one at he tip of the nose and the other in the direction of where the student is facing.
 [[https://raw.githubusercontent.com/jb-codemaker/ECE_Team9_Capstone/8a79cd72c9209e5425a49ab1ac52534816ac9cb7/Image/pose.png]]
 [[https://raw.githubusercontent.com/jb-codemaker/ECE_Team9_Capstone/8a79cd72c9209e5425a49ab1ac52534816ac9cb7/Image/cropped.png]]
 [[https://raw.githubusercontent.com/jb-codemaker/ECE_Team9_Capstone/8a79cd72c9209e5425a49ab1ac52534816ac9cb7/Image/student_not_found.png]]
